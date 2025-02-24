@@ -15,23 +15,25 @@
     compatible = "zmk,kscan-gpio-ec";
     label = "KSCAN";
     row-gpios
-    = <&pro_micro 4 GPIO_ACTIVE_HIGH>
-    , <&pro_micro 5 GPIO_ACTIVE_HIGH>
-    , <&pro_micro 6 GPIO_ACTIVE_HIGH>
-    , <&pro_micro 16 GPIO_ACTIVE_HIGH>
+    = <&gpio0 3 GPIO_ACTIVE_HIGH>
+    , <&gpio1 10 GPIO_ACTIVE_HIGH>
+    , <&gpio1 11 GPIO_ACTIVE_HIGH>
+    , <&gpio0 24 GPIO_ACTIVE_HIGH>
+    , <&gpio0 9 GPIO_ACTIVE_HIGH>
+    , <&gpio0 10 GPIO_ACTIVE_HIGH>
     ;
 
     mux-sel-gpios
-    = <&pro_micro 21 GPIO_ACTIVE_HIGH>
-    , <&pro_micro 20 GPIO_ACTIVE_HIGH>
-    , <&pro_micro 18 GPIO_ACTIVE_HIGH>
+    = <&gpio0 5 GPIO_ACTIVE_HIGH>
+    , <&gpio0 30 GPIO_ACTIVE_HIGH>
+    , <&gpio0 31 GPIO_ACTIVE_HIGH>
     ;
 
-    mux-en-gpios = <&pro_micro 10 GPIO_ACTIVE_HIGH>;
-    discharge-gpios = <&pro_micro 14 GPIO_ACTIVE_HIGH>;
-    col-channels = <4 6 2 1 3>;
+    mux-en-gpios = <&gpio1 9 GPIO_ACTIVE_HIGH>;
+    discharge-gpios = <&gpio0 2 GPIO_ACTIVE_HIGH>;
+    col-channels = <3 0 1 2 6 7 5>;
     io-channels = <&adc 1>;
-    power-gpios = <&pro_micro 15 GPIO_ACTIVE_HIGH>;
+    power-gpios = <&gpio1 13 GPIO_ACTIVE_HIGH>;
   };
 };
 
@@ -50,6 +52,3 @@
   };
 };
 
-// &nice_view_spi {
-//     cs-gpios = <&pro_micro 7 GPIO_ACTIVE_HIGH>;
-// };
